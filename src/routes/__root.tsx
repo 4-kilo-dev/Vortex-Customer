@@ -8,6 +8,7 @@ import {
 import { SiteHeader } from '@/components/site-header'
 import { SiteFooter } from '@/components/site-footer'
 import { WhatsAppButton } from '@/components/whatsapp-button'
+import { Analytics } from '@vercel/analytics/react'
 import { ThemeProvider, themeInitScript } from '@/lib/theme'
 import {
   CONTACT,
@@ -167,6 +168,7 @@ function RootLayout() {
         <SiteFooter />
         <WhatsAppButton />
       </div>
+      <Analytics />
     </ThemeProvider>
   )
 }
